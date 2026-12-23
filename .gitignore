@@ -10,3 +10,5 @@ src/MyApp.Web/App_Data/
 *.pfx
 *.pem
 *.key
+node_modules/
+payroll-system/client/dist/

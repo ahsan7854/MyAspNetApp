@@ -110,3 +110,9 @@ the client can review their answers from **My questionnaires**.
 
 The app uses HTTPS redirection. For local development, trust the ASP.NET Core
 development certificate if prompted by the SDK.
+
+## Payroll management system
+
+A separate React, Express, and MySQL payroll application is available in
+[`payroll-system`](./payroll-system/README.md). Follow its README to configure
+MySQL and run the app; it does not replace or change the ASP.NET application.
