@@ -33,5 +33,15 @@ MyAspNetApp/
 │   └── MyApp.UnitTests/
 ├── docs/
 ├── scripts/
+├── payroll-system/
+│   ├── client/
+│   │   ├── src/
+│   │   ├── index.html
+│   │   └── vite.config.js
+│   ├── server/
+│   │   └── src/
+│   ├── .env.example
+│   ├── package.json
+│   └── README.md
 ├── README.md
 └── .gitignore
